@@ -1,0 +1,28 @@
+Buy&Hold done
+CC ATM done
+CC 2% OTM done
+Protective Put 5% done
+Zero-cost Collar done
+Put-Spread Collar done
+                     ann    vol  ...  called_pct_months  avg_call_strike
+Buy&Hold          0.1094 0.1721  ...             0.0000              NaN
+CC ATM            0.0614 0.1014  ...             0.6568           1.0000
+CC 2% OTM         0.0933 0.1243  ...             0.4873           1.0200
+Protective Put 5% 0.0330 0.1360  ...             0.0000              NaN
+Zero-cost Collar  0.0190 0.0908  ...             0.4661           1.0222
+Put-Spread Collar 0.0315 0.1004  ...             0.4534           1.0245
+
+[6 rows x 12 columns]
+                     2008   2009   2020   2021    2022
+Buy&Hold          -0.4322 0.3907 0.1972 0.2481 -0.0820
+CC ATM            -0.2502 0.2004 0.0266 0.1927 -0.0538
+CC 2% OTM         -0.2949 0.2434 0.0528 0.2726 -0.0683
+Protective Put 5% -0.3704 0.1995 0.1429 0.1012 -0.1765
+Zero-cost Collar  -0.2368 0.0767 0.0067 0.1293 -0.1573
+Put-Spread Collar -0.2484 0.2362 0.0229 0.1386 -0.1361
+{'n_months': 224, 'start': '2008-02-01', 'pbp_ann': np.float64(0.053280405456568314), 'sim_ann': np.float64(0.0600239577549353), 'bh_ann': np.float64(0.11301581621210754), 'te_ann': np.float64(0.006743552298366984), 'corr': 0.8964767923794622, 'te_vol': 0.0548561650041572, 'pbp_vol': 0.12287552007304316, 'sim_vol': 0.10345125405085215}
+CC ATM [('c', 100.0, -1)] net cash 1.744
+CC 2% OTM [('c', 102.0, -1)] net cash 0.855
+Protective Put 5% [('p', 95.0, 1)] net cash -0.774
+Zero-cost Collar [('p', 95.0, 1), ('c', 102.24, -1)] net cash -0.0
+Put-Spread Collar [('p', 95.0, 1), ('p', 85.0, -1), ('c', 102.27, -1)] net cash 0.0
